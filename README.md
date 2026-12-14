@@ -1,6 +1,6 @@
-# JPEG Pleno Point Cloud Coding Verification Model v4.1
+# Accelerating Learned Point Cloud Geometry Compression via Rate-Aware Top-K Cardinality Prediction
 
-This is the software of the Verification Model (VM).
+An ExtraTrees-based predictor of the point-count scaling factor ρ, built on the JPEG Pleno Point Cloud Coding Verification Model v4.1.
 
 ## Adaptive Top-K / learned rho experiments (latent 16)
 
